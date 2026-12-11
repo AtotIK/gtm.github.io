@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Стартовая страница — быстрый переход</title>
+  <meta name="description" content="Стартовая страница ОТКРЫТОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО «ГОМЕЛЬТЕХМОНТАЖ»: поиск, почта, новости, правовая информация и фонд ТНПА, погода в Гомеле и курсы валют.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Иконки: Font Awesome 6 Brands (CC BY 4.0), CoreUI Brands (CC0 1.0), логотипы сайтов; герб Гомеля — Public Domain -->
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="site-header__logo-link" href="https://gtmoao.by"
+       target="_blank" rel="noopener"
+       title="Официальный сайт"
+       aria-label="Официальный сайт ОАО «Гомельтехмонтаж»">
+      <img class="site-header__logo" src="assets/gtm_logo_small.png"
+           alt="Логотип ОАО «Гомельтехмонтаж»" width="133" height="90">
+    </a>
+
+    <p class="site-header__title">
+      <span class="site-header__title-line">ОТКРЫТОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО</span>
+      <span class="site-header__title-line site-header__title-line--name">«ГОМЕЛЬТЕХМОНТАЖ»</span>
+    </p>
+
+    <a class="site-header__mail" href="https://mx4.dc.beltelecom.by"
+       target="_blank" rel="noopener"
+       title="Вход в корпоративную почту"
+       aria-label="Вход в корпоративную почту">
+      <svg class="site-header__mail-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <rect x="2.5" y="5" width="19" height="14" rx="2.5"></rect>
+        <path d="M3 6.6 12 13l9-6.4"></path>
+      </svg>
+    </a>
+  </header>
+
+  <main class="home">
+    <h1 class="visually-hidden">Стартовая страница — быстрый переход</h1>
+
+    <section class="link-group" aria-labelledby="group-search">
+      <h2 class="link-group__title" id="group-search">Поиск, почта, новости</h2>
+      <nav class="tiles" aria-label="Поиск, почта, новости">
+        <a class="tile" data-brand="yandex" href="https://ya.ru" target="_blank" rel="noopener">
+          <span class="tile__icon">
+            <img src="assets/yandex.svg" alt="" width="56" height="56">
+          </span>
+          <span class="tile__name">Яндекс</span>
+          <span class="tile__host">ya.ru</span>
+        </a>
+
+        <a class="tile" data-brand="google" href="https://google.by" target="_blank" rel="noopener">
+          <span class="tile__icon">
+            <img src="assets/google.svg" alt="" width="56" height="56">
+          </span>
+          <span class="tile__name">Google</span>
+          <span class="tile__host">google.by</span>
+        </a>
+
+        <a class="tile" data-brand="mailru" href="https://mail.ru" target="_blank" rel="noopener">
+          <span class="tile__icon">
+            <img src="assets/mailru.svg" alt="" width="56" height="56">
+          </span>
+          <span class="tile__name">Mail.ru</span>
+          <span class="tile__host">mail.ru</span>
+        </a>
+      </nav>
+    </section>
+
+    <section class="link-group" aria-labelledby="group-law">
+      <h2 class="link-group__title" id="group-law">Правовая информация и фонд ТНПА</h2>
+      <nav class="tiles" aria-label="Правовая информация и фонд ТНПА">
+        <a class="tile" data-brand="bii" href="https://bii.by" target="_blank" rel="noopener">
+          <span class="tile__icon">
+            <img src="assets/bii.png" alt="" width="56" height="56">
+          </span>
+          <span class="tile__name">Бизнес-Инфо</span>
+          <span class="tile__host">bii.by</span>
+        </a>
+
+        <a class="tile" data-brand="pravo" href="https://pravo.by" target="_blank" rel="noopener">
+          <span class="tile__icon">
+            <img src="assets/pravo.png" alt="" width="56" height="56">
+          </span>
+          <span class="tile__name">Pravo.by</span>
+          <span class="tile__host">pravo.by</span>
+        </a>
+
+        <a class="tile" data-brand="stroyp" href="https://xn--h1abobedddj0a.xn--90ais/" target="_blank" rel="noopener">
+          <span class="tile__icon">
+            <img src="assets/stroyp.png" alt="" width="56" height="56">
+          </span>
+          <span class="tile__name">Стройпрофи</span>
+          <span class="tile__host">стройпрофи.бел</span>
+        </a>
+      </nav>
+    </section>
+  </main>
+
+  <footer class="site-footer" aria-label="Курсы валют, герб Гомеля и погода">
+    <aside class="widget widget--currency" aria-label="Курсы валют в Гомеле">
+      <div class="widget__frame widget__frame--currency">
+        <iframe
+          src="https://admin.myfin.by/outer/informer/gomel/full"
+          title="Курсы валют в Гомеле — myfin.by"
+          width="100%" height="131"
+          frameborder="0" scrolling="no" loading="lazy" tabindex="-1"></iframe>
+        <a class="widget__overlay" href="https://myfin.by/currency/gomel"
+           target="_blank" rel="noopener"
+           aria-label="Открыть курсы валют в Гомеле на myfin.by"></a>
+      </div>
+    </aside>
+
+    <a class="site-footer__gomel" href="https://gomel.gov.by" target="_blank" rel="noopener"
+       title="Гомельский городской исполнительный комитет"
+       aria-label="Гомельский городской исполнительный комитет — gomel.gov.by">
+      <img src="assets/gomel-coat.png" alt="" width="85" height="85" loading="lazy">
+    </a>
+
+    <aside class="widget widget--weather" aria-label="Погода в Гомеле">
+      <div class="widget__frame widget__frame--weather">
+        <div id="78044aca6efb786b59c9278f0b221954" class="ww-informers-box-854753"><p class="ww-informers-box-854754"><a href="https://world-weather.ru/pogoda/belarus/gomel/">Точный прогноз погоды в Гомеле</a></p></div><script async type="text/javascript" charset="utf-8" src="https://world-weather.ru/wwinformer.php?userid=78044aca6efb786b59c9278f0b221954"></script><style>.ww-informers-box-854754{-webkit-animation-name:ww-informers54;animation-name:ww-informers54;-webkit-animation-duration:1.5s;animation-duration:1.5s;white-space:nowrap;overflow:hidden;-o-text-overflow:ellipsis;text-overflow:ellipsis;font-size:12px;font-family:Arial;line-height:18px;text-align:center}@-webkit-keyframes ww-informers54{0%,80%{opacity:0}100%{opacity:1}}@keyframes ww-informers54{0%,80%{opacity:0}100%{opacity:1}}</style>
+      </div>
+    </aside>
+  </footer>
+
+</body>
+</html>
